@@ -1,0 +1,13 @@
+{
+  "name": "mui-x-internals-dir-import-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal repro: @mui/x-internals@9.7.0 /disposable crashes under Node native ESM with ERR_UNSUPPORTED_DIR_IMPORT",
+  "scripts": {
+    "repro": "node index.mjs"
+  },
+  "dependencies": {
+    "@mui/x-internals": "9.7.0"
+  }
+}
